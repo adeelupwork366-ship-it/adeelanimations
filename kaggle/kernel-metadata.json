@@ -1,15 +1,1 @@
-{
-  "id": "adeel122/remotion-balloon-gpu-render",
-  "title": "Balloon Man - full quality 1080p render (GPU)",
-  "code_file": "render.ipynb",
-  "language": "python",
-  "kernel_type": "notebook",
-  "is_private": true,
-  "enable_gpu": true,
-  "enable_tpu": false,
-  "enable_internet": true,
-  "keywords": ["remotion", "three.js", "video", "gpu"],
-  "dataset_sources": [],
-  "kernel_sources": [],
-  "competition_sources": []
-}
+{"id":"adeel122/remotion-balloon-cpu-render","title":"Balloon Man - full quality 1080p render (CPU)","code_file":"render.ipynb","language":"python","kernel_type":"notebook","is_private":true,"enable_gpu":false,"enable_tpu":false,"enable_internet":true,"keywords":["remotion","three.js","video","cpu"],"dataset_sources":[],"kernel_sources":[],"competition_sources":[]}
